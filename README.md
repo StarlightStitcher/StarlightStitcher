@@ -39,17 +39,17 @@ A portfolio of antenna and RF projects covering microstrip patch design, a 2×2 
 
 **Focus:** Ansys HFSS · MATLAB · RF measurement · Antenna design · Biomedical electromagnetics
 
+### 📡 [HERMES — Wearable Biometric Data Transmission](https://github.com/StarlightStitcher/HERMES-Wireless-Biometric-Transmission)
+
+A wearable sensing and wireless-transmission prototype developed for EGRE 541 — Medical Devices. Integrates MAX30102 pulse-oximetry/heart-rate sensing and DHT22 environmental sensing with an Arduino Leonardo, an nRF24L01+ transceiver, and a custom 2.4 GHz microstrip patch antenna. The project documentation distinguishes validated sensing and antenna work from the end-to-end receiver link, which was not tested in the reported phase.
+
+**Focus:** Arduino · Biomedical instrumentation · Sensor integration · Wireless systems · RF antenna design
+
 ### 💊 MedTrack — Smart Medication Adherence Device
 
 A medication-adherence device concept using magnetic sensing to detect medication-bottle access and support reminders. The design process considered user needs, accessibility, privacy, affordability, and practical embedded implementation.
 
 **Focus:** Medical-device design · Sensor integration · Embedded systems · Human-centered design
-
-### 📡 HERMES — Wireless Biometric Data Transmission
-
-A wireless biomedical instrumentation project combining physiological sensing, microcontroller-based acquisition, an nRF24L01+ radio link, and a custom 2.4 GHz microstrip patch antenna.
-
-**Focus:** Wireless communication · Arduino · Biomedical instrumentation · RF integration
 
 ### 🏥 NEST — Non-Contact NICU Patient Monitoring
 
