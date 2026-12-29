@@ -45,6 +45,12 @@ A wearable sensing and wireless-transmission prototype developed for EGRE 541 �
 
 **Focus:** Arduino · Biomedical instrumentation · Sensor integration · Wireless systems · RF antenna design
 
+### ☀️ [HELIOS — RF Hyperthermia Research](https://github.com/StarlightStitcher/HELIOS-RF-Hyperthermia-Research)
+
+An academic biomedical electromagnetics investigation combining a 5.8 GHz HFSS study of a 2×2 patch-array antenna and simplified layered tissue phantom with a separate 2.35 GHz laboratory temperature experiment using skin-mimicking gel and fiber-optic probes. The documentation distinguishes simulated SAR results from measured temperature outcomes.
+
+**Focus:** RF hyperthermia · Ansys HFSS · SAR analysis · Tissue modeling · Experimental measurement
+
 ### 💊 MedTrack — Smart Medication Adherence Device
 
 A medication-adherence device concept using magnetic sensing to detect medication-bottle access and support reminders. The design process considered user needs, accessibility, privacy, affordability, and practical embedded implementation.
