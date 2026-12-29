@@ -5,105 +5,91 @@
 </div>
 
 <br>
-✦ Hello, I'm Regina! 🌙
 
-### Biomedical Engineering Student | Embedded Systems | Medical Devices
+<div align="center">
 
-*Exploring the space between human health, electronics, and engineering.*
+# ✦ Biomedical Engineering · Embedded Systems · Medical Devices
 
-I'm a Biomedical Engineering student at **Virginia Commonwealth University**, pursuing a minor in Electrical Engineering, with an expected graduation of **May 2027**.
+**Biomedical Engineering student at Virginia Commonwealth University**  
+Electrical Engineering minor · Expected graduation: May 2027
 
-I'm fascinated by the intersection of hardware, software, and healthcare—especially embedded systems, biomedical instrumentation, sensors, and medical-device development.
+*Building at the intersection of human health, electronics, and engineering.*
 
-I enjoy taking an idea from a concept to a working system, figuring out why something doesn't work along the way, and learning something new with every iteration.
+</div>
 
 ---
 
-## ✧ Areas of Interest
+## About
 
-- Embedded systems and firmware development
-- Biomedical instrumentation and medical devices
-- Electronics and circuit design
-- Sensor integration and physiological signal processing
-- Wireless communication and data acquisition
-- Hardware development and PCB design
+I'm a Biomedical Engineering student interested in developing medical devices and embedded systems that connect hardware, software, and human health. My work spans sensor integration, physiological signal processing, microcontroller firmware, electronics, wireless communication, and electromagnetic design.
 
-## ☾ Technologies & Tools
+I enjoy taking engineering ideas from requirements and early prototypes through implementation, testing, and iteration. I'm especially interested in embedded firmware, biomedical instrumentation, and the electronics behind medical devices.
 
-| Category | Tools & Technologies |
-|---|---|
-| Programming | Python, MicroPython, MATLAB, Arduino C |
-| Embedded Systems | Raspberry Pi Pico 2 W, Arduino, I²C, BLE, nRF24L01+ |
-| Engineering Software | Ansys HFSS, MATLAB/Simulink, SolidWorks |
-| Laboratory | Oscilloscopes, multimeters, waveform generators, power supplies |
-| Fabrication | Soldering, 3D printing, laser cutting |
+## Featured Engineering Projects
 
-## ✦ Featured Projects
+### 🌙 [SELENE — Wearable Multi-Sensor Health Monitor](https://github.com/StarlightStitcher/selene-wearable-health-monitor)
 
-### 🌙 SELENE — Wearable Multi-Sensor Health Monitoring System
+A Raspberry Pi Pico 2 W wearable prototype integrating optical PPG, temperature, and ambient-light sensors. Developed modular MicroPython firmware for physiological signal processing, sensor-contact detection, and Bluetooth Low Energy data transmission.
 
-A wearable health-monitoring system developed using a Raspberry Pi Pico 2 W and multiple physiological sensors. Named after the Greek goddess and personification of the Moon, SELENE represents the continuous observation of physiological signals and rhythms.
+**Focus:** Embedded firmware · Biomedical sensors · I²C · PPG · BLE
 
-**Technologies:** MicroPython · Raspberry Pi Pico 2 W · I²C · BLE · MAX30102 · MAX30205 · VEML7700
+### ✨ [ORION — Antenna Design & RF Engineering](https://github.com/StarlightStitcher/Orion-Antenna-Design-RF-Engineering)
 
-### 🪽 HERMES — Wireless Biometric Data Transmission System
+A portfolio of antenna and RF projects covering microstrip patch design, a 2×2 antenna array, electromagnetic simulation, fabrication, measurement, and biomedical RF applications.
 
-A wireless biometric-data acquisition system integrating physiological sensors, an Arduino, an nRF24L01+ transceiver, and a fabricated microstrip patch antenna. Inspired by Hermes, the messenger of the Greek gods, this project explores wireless communication and physiological data transmission.
-
-**Technologies:** Arduino · nRF24L01+ · Wireless Communication · RF · MATLAB · Ansys HFSS
-
-### ✨ ORION — Antenna Design & Electromagnetic Modeling
-
-A collection of antenna design projects involving analytical calculations, electromagnetic simulation, fabrication, and experimental testing. Named after the constellation Orion, this project represents the exploration of electromagnetic structures and wireless communication.
-
-**Technologies:** Ansys HFSS · MATLAB · Microstrip Patch Antennas · RF Testing
-
-### ☀️ HELIOS — RF Hyperthermia & Biological-Tissue Modeling
-
-An electromagnetic modeling and experimental research project exploring RF hyperthermia applications. Includes antenna-array design, biological-tissue modeling, specific absorption rate (SAR) analysis, and experimental RF heating.
-
-**Technologies:** Ansys HFSS · MATLAB · RF Engineering · Electromagnetic Simulation · SAR Analysis
+**Focus:** Ansys HFSS · MATLAB · RF measurement · Antenna design · Biomedical electromagnetics
 
 ### 💊 MedTrack — Smart Medication Adherence Device
 
-A medical-device concept designed to track medication access and support adherence through sensor-based detection and reminders. Developed with consideration for usability, accessibility, privacy, and patient needs.
+A medication-adherence device concept using magnetic sensing to detect medication-bottle access and support reminders. The design process considered user needs, accessibility, privacy, affordability, and practical embedded implementation.
 
-**Technologies:** Sensor Integration · Embedded Systems · Medical-Device Design
+**Focus:** Medical-device design · Sensor integration · Embedded systems · Human-centered design
 
----
+### 📡 HERMES — Wireless Biometric Data Transmission
 
-## 🌱 Currently Exploring
+A wireless biomedical instrumentation project combining physiological sensing, microcontroller-based acquisition, an nRF24L01+ radio link, and a custom 2.4 GHz microstrip patch antenna.
 
-- PCB design and electronic hardware development
-- Embedded firmware and microcontroller applications
-- Hardware debugging and system integration
-- Building personal engineering projects
+**Focus:** Wireless communication · Arduino · Biomedical instrumentation · RF integration
 
-## ✧ A Little More About Me
+### 🏥 NEST — Non-Contact NICU Patient Monitoring
 
-Outside of engineering, I enjoy astronomy, Greek mythology, crafting, and anything that lets me create something with my hands.
+An ongoing senior capstone project developing a non-contact patient-monitoring prototype for neonatal intensive-care environments. The system architecture brings together radar-based sensing, embedded processing, environmental monitoring, and a patient-facing monitoring interface.
 
-I believe engineering and creativity belong together. There's always something new to discover.
+**Focus:** Embedded systems · Sensor interfaces · Signal processing · Hardware/software integration
 
 ---
 
-### ☄️ Let's Connect
+## Technical Toolkit
+
+| Area | Tools & Technologies |
+|---|---|
+| Programming | Python, MicroPython, MATLAB, Arduino C |
+| Embedded & Electronics | Raspberry Pi Pico 2 W, Arduino, I²C, BLE, nRF24L01+ |
+| Biomedical Sensing | MAX30102, MAX30205, VEML7700, physiological signal processing |
+| Engineering Software | Ansys HFSS, MATLAB/Simulink, SolidWorks |
+| Lab & Prototyping | Oscilloscopes, multimeters, waveform generators, power supplies, soldering, 3D printing |
+
+## Areas of Interest
+
+- Embedded systems and firmware for medical devices
+- Biomedical instrumentation and physiological sensing
+- Electronics, circuit design, and hardware development
+- Sensor integration and signal processing
+- Wireless communication and connected devices
+- Medical-device prototyping, testing, and product development
+
+## Beyond Engineering
+
+When I'm not working on a project, I'm usually doing something creative or exploring astronomy, Greek mythology, and the little details that make the universe interesting. I like bringing that same curiosity and creativity into engineering.
+
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/regina-velazquez)
 
-*Thanks for stopping by. Stay curious, keep creating, and reach for the stars.* ✨
+---
 
-<!--
-**StarlightStitcher/StarlightStitcher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+*Stay curious. Keep creating. Reach for the stars.* ✦
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
