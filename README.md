@@ -51,11 +51,11 @@ An academic biomedical electromagnetics investigation combining a 5.8 GHz HFSS s
 
 **Focus:** RF hyperthermia · Ansys HFSS · SAR analysis · Tissue modeling · Experimental measurement
 
-### 💊 MedTrack — Smart Medication Adherence Device
+### 💊 [MedTrack — Medication Adherence Design Concept](https://github.com/StarlightStitcher/MedTrack-Medication-Adherence-Concept)
 
-A medication-adherence device concept using magnetic sensing to detect medication-bottle access and support reminders. The design process considered user needs, accessibility, privacy, affordability, and practical embedded implementation.
+An academic medication-adherence design project that evolved from an electronic smart-cap concept using magnetic sensing to a simplified NFC-based bottle-cap concept. The revised direction explores deliberate phone-tap logging and reminder workflows while reducing powered hardware complexity. This is a documented design concept—not a fabricated or validated prototype—and neither bottle access nor an NFC tap verifies medication ingestion.
 
-**Focus:** Medical-device design · Sensor integration · Embedded systems · Human-centered design
+**Focus:** Human-centered medical-device design · NFC interaction · Sensor concepts · Accessibility · Privacy
 
 ### 🏥 NEST — Non-Contact NICU Patient Monitoring
 
