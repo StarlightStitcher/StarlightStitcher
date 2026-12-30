@@ -39,6 +39,12 @@ A portfolio of antenna and RF projects covering microstrip patch design, a 2×2 
 
 **Focus:** Ansys HFSS · MATLAB · RF measurement · Antenna design · Biomedical electromagnetics
 
+### ⚡ [AEGIS — Applied Electromagnetics & Computational Engineering](https://github.com/StarlightStitcher/AEGIS-Electromagnetics)
+
+An EGRE 309 laboratory archive covering electrostatics, numerical methods in electromagnetics, capacitor design, magnetic fields, inductance, and inductive sensing. Includes five lab investigations, MATLAB source scripts, analytical modeling, numerical computation, and simulation work.
+
+**Focus:** Electromagnetics · MATLAB · Numerical methods · COMSOL · Field visualization · Inductive sensing
+
 ### 📡 [HERMES — Wearable Biometric Data Transmission](https://github.com/StarlightStitcher/HERMES-Wireless-Biometric-Transmission)
 
 A wearable sensing and wireless-transmission prototype developed for EGRE 541 — Medical Devices. Integrates MAX30102 pulse-oximetry/heart-rate sensing and DHT22 environmental sensing with an Arduino Leonardo, an nRF24L01+ transceiver, and a custom 2.4 GHz microstrip patch antenna. The project documentation distinguishes validated sensing and antenna work from the end-to-end receiver link, which was not tested in the reported phase.
